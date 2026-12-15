@@ -1,12 +1,12 @@
 {
     "success": true,
-    "version": "3.3.6",
-    "url": "https://ghproxy.net/https://github.com/xiche155/suxun-assistant/releases/download/v3.3.6/suxun_v3.3.6.exe",
+    "version": "3.3.7",
+    "url": "https://ghproxy.net/https://github.com/xiche155/suxun-assistant/releases/download/v3.3.7/suxun_v3.3.7.exe",
     "urls": [
-        "https://ghproxy.net/https://github.com/xiche155/suxun-assistant/releases/download/v3.3.6/suxun_v3.3.6.exe",
-        "https://gh-proxy.com/https://github.com/xiche155/suxun-assistant/releases/download/v3.3.6/suxun_v3.3.6.exe",
-        "https://github.com/xiche155/suxun-assistant/releases/download/v3.3.6/suxun_v3.3.6.exe"
+        "https://ghproxy.net/https://github.com/xiche155/suxun-assistant/releases/download/v3.3.7/suxun_v3.3.7.exe",
+        "https://gh-proxy.com/https://github.com/xiche155/suxun-assistant/releases/download/v3.3.7/suxun_v3.3.7.exe",
+        "https://github.com/xiche155/suxun-assistant/releases/download/v3.3.7/suxun_v3.3.7.exe"
     ],
-    "notes": "【核心修复】\n1. 修复最后一条消息只粘贴不发送的问题，发送后必定弹出完成提示。\n2. 修复消息库点击“添加模板”无响应的问题。\n3. 修复消息库下拉菜单错位问题。\n\n【体验优化】\n1. 全面升级为单文件版本，去除多余的依赖文件夹，双击即用。\n2. 统一各弹窗的液态玻璃 UI 风格。\n3. 消息库下拉菜单改为毛玻璃质感。\n\n【提示】\n单文件版首次启动解压需稍等几秒，如遇杀毒软件拦截请添加信任。",
+    "notes": "1. 消息库新增官方模板同步，支持一键下载并保留本地自定义模板\n2. 优化发送引擎，文本连续发送速度大幅提升\n3. 修复文本、游戏模式及图片发送最后一条只粘贴不发送的问题\n4. 新增同步状态提示，优化关于页标识排版",
     "force": false
 }
